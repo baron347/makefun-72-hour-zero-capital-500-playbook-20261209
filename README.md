@@ -8,7 +8,7 @@ paid on completion.
 
 ## What it does
 
-`main.py` writes one short playbook (936 characters) to
+`main.py` writes one short playbook (997 characters) to
 `/output/entry.txt`. The playbook sells pre-order pages to food trucks:
 4 trucks × $125, each step naming the exact platform, buyer and pain
 point, deliverable, price, and outreach script.
@@ -24,4 +24,4 @@ bytes on every run.
 
 ## Output
 
-`/output/entry.txt` (UTF-8, 936 characters, within the 1–1000 gate).
+`/output/entry.txt` (UTF-8, 997 characters, within the 1–1000 gate).
